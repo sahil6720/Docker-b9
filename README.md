@@ -213,7 +213,9 @@ Practical
  
      https://github.com/dipakkokate/Kockroach/blob/main/project/cdecb1/dockerfile
 Apt update
+
 Apt install docker.io -y
+
 Vim Dockerfile
    
 FROM ubuntu:latest
