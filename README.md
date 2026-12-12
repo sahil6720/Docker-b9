@@ -1,11 +1,18 @@
  DOCKER
  
 What is Docker?
+
 Docker is an open-source platform used to build, package, and run applications inside containers.
 “Docker allows developers to run applications with all their required dependencies in a consistent environment.”
+
+
 Why do we use Docker?
+
 Suppose you develop a Python application on your laptop.
-It works perfectly on your laptop, but when you run it on another computer, it shows errors because of different Python versions or missing libraries.
+
+It works perfectly on your laptop, but when you run it on another computer,
+
+it shows errors because of different Python versions or missing libraries.
 Docker solves this problem by packaging the application and its dependencies into a container.
 Main benefit: It works consistently across different environments.
 What is a Docker container?
