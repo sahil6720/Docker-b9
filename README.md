@@ -1,6 +1,7 @@
 #Docker notes
 
 What is Docker?
+
 Docker is an open-source platform used to build, package, and run applications inside containers.
 “Docker allows developers to run applications with all their required dependencies in a consistent environment.”
 
